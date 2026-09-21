@@ -1,66 +1,31 @@
-# Steel Scrap Price Prediction and Analysis Platform
+# STEEL CUT: Scrap-Price Forecasting and Decision Support
 
-## Project Overview
-This project focuses on predicting and analyzing the price trends of **steel scrap**, a critical resource in the steel industry.  
-The goal is to assist stakeholders in securing steel scrap at lower costs, achieving carbon neutrality, and enhancing the sustainability of the steel industry.
+A five-person team project completed in 2023 in collaboration with MT Data Co., Ltd., Daegu Branch.
 
-- **Key Objectives**:  
-  - Short-, mid-, and long-term price predictions (7-day, 14-day, 28-day)
-  - Price trend analysis based on economic indicators and key variables
-  - Development of an intuitive web-based UI/UX platform  
+## Project motivation
 
----
+A forecast becomes useful when someone can examine what it means for a decision. STEEL CUT brought scrap-price forecasts, historical trends, and supporting indicators into a dashboard intended to support inspection of purchasing-relevant information.
 
-## Key Features
-### 1. **Steel Scrap Price Prediction Model**
-- **Applied Models**:
-  - DLinear (Final Model)
-  - Prophet
-  - XGBoost, Random Forest, LSTM (For Benchmarking)
-- **Prediction Performance**:
-  - 7-day prediction: RMSE 3.81, Accuracy 84%
-  - 14-day prediction: RMSE 7.99, Accuracy 73%
-  - 28-day prediction: RMSE 20.13, Accuracy 62%
+## My contribution
 
-### 2. **Web Platform**
-- **Pages**:
-  - Home: Dashboard displaying average and predicted prices
-  - Data Table: Steel scrap prices and associated economic indicators
-  - Detailed Charts: Price trends, feature importance, and carbon emission maps
-  - Support Center: FAQs, basic information, and developer details
+I served as project manager, coordinating the team and the interface's information structure. The dashboard connected an overview with forecasts, supporting data, and explanatory help. Modeling, implementation, and the resulting product were team efforts.
 
-### 3. **Automated Data Pipeline**
-- **Data Collection**:
-  - Web scraping using Selenium and BeautifulSoup
-  - Resampling data to weekly and daily intervals
-- **Automation**:
-  - Weekly updates at 7 PM on Sundays with model retraining (Cron scheduled)
+## What this repository contains
 
----
+- [modeling/](modeling/): Forecasting notebooks, including DLinear, Prophet, random-forest, and XGBoost explorations.
+- [react_dashboard/](react_dashboard/): Dashboard interface source files.
+- [DB/](DB/): Database scripts and project data files.
+- [Development report](ScrapPricePrediction_DevelopmentCompletionReport.pdf) and [presentation](ScrapPricePrediction_Presentation.pdf): Historical project documentation.
+- [Demonstration video](Web_Platform_Demonstration.mp4): A record of the project interface.
 
-## Data and Technology Stack
-### Data
-- **Dependent Variables**: Average steel scrap prices (Iron Scrap, Heavy A, Light A, Turnings A, Turnings C)
-- **Independent Variables**: Key economic indicators such as crude oil prices, gold prices, exchange rates, and iron ore imports
-- **Data Period**: August 2006 ~ December 2023
+## Status and scope
 
-### Technology Stack
-- **Languages**: Python, JavaScript
-- **Modeling Libraries**:
-  - Pandas, Numpy, Scikit-Learn, Darts, Autogluon, Prophet, XGBoost
-- **Web Frameworks**:
-  - React, Node.js
-- **Database**: PostgreSQL
+This repository preserves a historical team project. The original workflow ran locally with manual data updates; it is not a maintained live forecasting service. Automated updates and retraining were proposed extensions, rather than established operating features.
 
----
+The project explored support for procurement decisions. It did not measure cost savings, carbon-emission reductions, or usability outcomes. Model results in the historical materials should be read in the context of their evaluation setup, rather than as evidence of real-world purchasing benefits.
 
-## Benefits and Future Improvements
-### Benefits
-- Supports cost-effective steel scrap procurement to enhance corporate competitiveness
-- Contributes to carbon neutrality and ensures sustainability in the steel industry
-- Provides real-time insights into steel scrap prices and associated economic indicators
+The repository contains project components and documentation; it does not currently provide a complete, verified setup guide for reproducing the full application.
 
-### Future Improvements
-- **Automation**: Implement Cron-based scheduling for data updates and model retraining
-- **Server Stability**: Transition from local to server-based infrastructure
-- **Model Performance**: Improve prediction accuracy for 14-day and 28-day forecasts
+## Further context
+
+See [Systems & Demos](https://sean733.net/design/) for the portfolio presentation. The English interface demonstration there is a reconstructed front-end demo; it is not connected to live data or deployed prediction models.
