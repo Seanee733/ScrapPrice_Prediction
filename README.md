@@ -1,6 +1,6 @@
 # STEEL CUT: Scrap-Price Forecasting and Decision Support
 
-A five-person team project completed in 2023 in collaboration with MT Data Co., Ltd., Daegu Branch.
+A five-person team project completed in 2023 in collaboration with MTDATA Co., Ltd.
 
 ## Project motivation
 
@@ -8,7 +8,7 @@ A forecast becomes useful when someone can examine what it means for a decision.
 
 ## My contribution
 
-I served as project manager, coordinating the team and the interface's information structure. The dashboard connected an overview with forecasts, supporting data, and explanatory help. Modeling, implementation, and the resulting product were team efforts.
+I served as project manager, coordinating the team and the interface's information structure, and authored the Gantt chart, SRS, functional spec, and final delivery report. I reviewed recent forecasting studies and proposed DLinear as the team's main modeling approach, designed and built the initial React/CSS interface, and contributed to model optimization. I also led client meetings and presented the final results to MTDATA Co., Ltd. leadership. The dashboard connected an overview with forecasts, supporting data, and explanatory help. Modeling, implementation, and the resulting product were team efforts.
 
 ## What this repository contains
 
